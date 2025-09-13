@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-pink-600">
+    <div class="p-[45px] mx-auto flex items-center justify-center">
+        <form method="post" class="post h-full z-1">
+            <div id="form-body" class="my-[10px]">
+                <div class="w-[230px] py-[10px] mx-auto text-[30px]/1 text-center text-gray-500">PHOTO EDITOR</div>
+                <div id="input-area">
+                    <div class="mb-6 mt-6">
+                        <input type="text" id="search-box" placeholder="Enter Image URL"
+                            class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+                    </div>
+
+                </div>
+                <div class="mb-2">
+                    <button type="button" id="submit-button"
+                        class="cursor-pointer text-white bg-pink-600 hover:bg-pink-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 w-full">Submit</button>
+                    <p class="text-center text-[#868686] text-[12px]">Ex:
+                        https://source.unsplash.com/400x500?pizza</p>
+                </div>
+                <div class="control-menu">
+                    <div class="mb-1">
+                        <label for="brightness-slider">
+                            <p class="text-center">
+                                brightness
+                            </p>
+                        </label>
+                        <input type="range" id="brightness-slider" class="w-full accent-pink-600" min="0" max="170"
+                            value="100" oninput="updateImage()">
+                    </div>
+                    <div class="mb-1">
+                        <label for="contrast-slider">
+                            <p class="text-center">
+                                contrast
+                            </p>
+                        </label>
+                        <input type="range" id="contrast-slider" class="w-full accent-pink-600" min="0" max="170"
+                            value="100" oninput="updateImage()">
+                    </div>
+                    <div class="mb-1">
+                        <label for="hue-slider">
+                            <p class="text-center">
+                                hue
+                            </p>
+                        </label>
+                        <input type="range" id="hue-slider" class="w-full accent-pink-600" min="0" max="360" value="0"
+                            oninput="updateImage()">
+                    </div>
+                    <div class="mb-1">
+                        <label for="blur-slider">
+                            <p class="text-center">
+                                blur
+                            </p>
+                        </label>
+                        <input type="range" id="blur-slider" class="w-full accent-pink-600" min="0" max="10" value="0"
+                            oninput="updateImage()">
+                    </div>
+                    <div class="mb-1">
+                        <label for="saturation-slider">
+                            <p class="text-center">
+                                saturation
+                            </p>
+                        </label>
+                        <input type="range" id="saturation-slider" class="w-full accent-pink-600" min="0" max="360"
+                            value="100" oninput="updateImage()">
+                    </div>
+                    <div class="mb-1">
+                        <label for="sepia-slider">
+                            <p class="text-center">
+                                sepia
+                            </p>
+                        </label>
+                        <input type="range" id="sepia-slider" class="w-full accent-pink-600" min="0" max="100" value="0"
+                            oninput="updateImage()">
+                    </div>
+                </div>
+            </div>
+        </form>
+        <div id="img-box" class="z-99">
+            <img id="img"
+                class="rounded-tr-2xl rounded-br-2xl object-contain max-w-[900px] max-h-[530px]"></img>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+</html>

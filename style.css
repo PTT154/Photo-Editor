@@ -1,0 +1,11 @@
+form {
+    width: 312px;
+    height: 100%;
+    padding: 25px;
+    background-color: #fff;
+    box-shadow: 0px 15px 60px #b6354e;
+    border-radius: 20px;
+    position: relative;
+    color: #868686;
+}
+
